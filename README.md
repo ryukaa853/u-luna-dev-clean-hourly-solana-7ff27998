@@ -1,5 +1,11 @@
 # Probe, Confirm, Commit — hourly Solana paper bot
 
+[![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ryukaa853/u-luna-dev-clean-hourly-solana-7ff27998/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ryukaa853/u-luna-dev-clean-hourly-solana-7ff27998/reward.svg)
+
+Bounty: https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998
+
 A deterministic, long-only paper-trading bot for the make.fun
 "Clean Hourly Solana Paper Bot Benchmark (Dec 22)" bounty, speaking the
 `agent-fun/bars-replay/v1` protocol through the vendored SDK in
